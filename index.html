@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عقارات الفيوم</title>
+<meta name="description" content="وحدات للبيع في الفيوم: أسهم اتحاد ملاك وشقق جاهزة وأدوار كاملة في دله ومعهد الأورام وجنب أبراج تبارك، بالصور والأسعار وحالة التوفر.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a20);--ink:light-dark(#14232a,#e8f1f3);--mut:light-dark(#5a6b72,#9db1b8);--lake:light-dark(#0f5c74,#0b4153);--lake2:light-dark(#e6f2f5,#11303b);--card:light-dark(#ffffff,#10252d);--line:light-dark(#dfe8eb,#1f3b45);--hi:light-dark(#0f5c74,#7cc7dc);--warn:light-dark(#fff4e0,#3a2a10);--coral:#ff6b4a;--ok:#16a06a;--no:#b8445a;--res:#d98a14}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cairo,Tajawal,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+button,select,input,textarea{font:inherit}:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--lake);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
+.logo{font:800 21px Cairo;display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--coral);display:grid;place-items:center;font-style:normal}
+.nr{display:flex;gap:10px;align-items:center}
+.wa{background:#25d366;color:#05351c;font-weight:700;text-decoration:none;padding:10px 18px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:0;cursor:pointer}
+.adm{background:#ffffff1f;color:#fff;border:1.5px solid #ffffff55;border-radius:999px;min-height:44px;padding:8px 16px;font-weight:700;cursor:pointer}
+.adm[aria-pressed=true]{background:var(--coral);border-color:var(--coral)}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#"><i>ع</i>عقارات الفيوم</a>
+  <div class="nr"><button class="adm" id="admBtn" hidden aria-pressed="false">وضع المطور</button><a class="wa" href="https://wa.me/201140851039" target="_blank" rel="noopener">واتساب</a></div>
+</div></nav>
+<style>
+#tabs{background:var(--lake2);border-bottom:1px solid var(--line);position:sticky;top:64px;z-index:4}
+#tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+#tabs a{flex:none;text-decoration:none;font-weight:700;padding:8px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;color:var(--ink)}
+#tabs a[aria-current=page]{background:var(--lake);color:#fff}
+.view{padding-block:28px 48px}
+.view h1{font-size:clamp(26px,3.5vw,36px);margin-bottom:6px}
+.view .sub{color:var(--mut);margin:0 0 18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:12px;margin-bottom:18px}
+.box h2{font-size:20px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px}
+.fg input,.fg select,.fg textarea,.box select,.box input[type=search]{min-height:44px;font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--card);color:var(--ink);width:100%}
+.fg .wide{grid-column:1/-1}
+.pipe{display:flex;gap:8px;flex-wrap:wrap}
+.pipe button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer;text-align:start}
+.pipe button b{font:800 20px Cairo;margin-inline-end:6px;color:var(--hi)}
+.pipe button.on{border-color:var(--coral);background:#ffe5de22}
+.lc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:8px}
+.lc.due{border-color:var(--res);box-shadow:inset 4px 0 0 var(--res)}
+.lc .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.lc .top b{font-size:18px}
+.lc .meta{color:var(--mut);font-size:14px;display:flex;gap:10px;flex-wrap:wrap}
+.lc .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.lc .row select,.lc .row input{min-height:44px;border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--card);color:var(--ink);font-size:15px}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.tpl{white-space:pre-wrap;background:var(--lake2);border-radius:12px;padding:14px;margin:0;font:inherit}
+.al{display:grid;gap:8px}
+.al div{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.al .old{color:var(--res);font-weight:700}
+.lt details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}
+.lt summary{font-weight:700;cursor:pointer;min-height:28px}
+.lt details p,.lt details ul{margin:8px 0 0}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:8px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 14px;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--lake);color:#fff;display:grid;place-items:center;font-weight:800}
+.ltnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.ltnav a{text-decoration:none;background:var(--lake2);border-radius:999px;padding:8px 14px;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.ltnav a:focus-visible{outline:3px solid var(--coral)}
+.note{background:var(--warn);border-radius:12px;padding:12px 14px;margin:0 0 16px}
+.ic{position:relative;border-radius:10px;overflow:hidden;background:var(--lake2)}
+.ics{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory}.ics img{flex:0 0 100%;scroll-snap-align:start;width:100%;max-height:260px;object-fit:contain;background:#0001;cursor:zoom-in}
+.ilink{overflow-wrap:anywhere;font-size:14px}
+</style>
+<nav id="tabs" hidden aria-label="مساحة الشغل"><div class="wrap">
+  <a href="#" data-tab="units">الوحدات</a><a href="#crm" data-tab="crm">العملاء</a><a href="#ads" data-tab="ads">الإعلانات</a><a href="#learn" data-tab="learn">اتعلم</a><a href="#ideas" data-tab="ideas">أفكار</a>
+</div></nav>
+
+<section id="vcrm" class="view wrap" hidden>
+  <h1>العملاء</h1><p class="sub">كل عميل كلمك، وفين وصلتوا، وإمتى تكلمه تاني.</p>
+  <div class="box"><h2>متابعات النهارده</h2><div id="crmDue" class="al"></div></div>
+  <div class="box"><h2>+ عميل جديد</h2>
+    <form id="leadForm" class="fg">
+      <input name="name" required placeholder="الاسم" aria-label="الاسم">
+      <input name="phone" inputmode="tel" placeholder="الموبايل" aria-label="الموبايل">
+      <select name="source" aria-label="جه منين"><option value="">جه منين؟</option><option>جروب فيسبوك</option><option>ماركت بليس</option><option>واتساب</option><option>معارف</option><option>مكالمة</option><option>تاني</option></select>
+      <select name="need" aria-label="عايز إيه"><option value="">سكن ولا استثمار؟</option><option>سكن</option><option>استثمار</option><option>الاتنين</option></select>
+      <input name="budget" placeholder="الميزانية / المقدم" aria-label="الميزانية">
+      <input name="region" placeholder="المنطقة اللي عايزها" aria-label="المنطقة">
+      <select name="unit_id" id="leadUnit" aria-label="الوحدة اللي سأل عليها"></select>
+      <input name="next_date" type="date" aria-label="ميعاد المتابعة">
+      <textarea name="notes" class="wide" rows="2" placeholder="ملاحظات: سأل على إيه، اعتراضه، مين بيقرر معاه..." aria-label="ملاحظات"></textarea>
+      <button class="btn" type="submit">سجّل العميل</button>
+    </form>
+  </div>
+  <div class="pipe" id="pipe" style="margin-bottom:14px"></div>
+  <input type="search" id="crmQ" placeholder="دوّر بالاسم أو الموبايل أو الملاحظات" aria-label="بحث في العملاء" style="min-height:44px;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--card);color:var(--ink);width:100%;margin-bottom:14px">
+  <div class="lgrid" id="leadList"></div>
+</section>
+
+<section id="vads" class="view wrap" hidden>
+  <h1>الإعلانات</h1><p class="sub">اعمل إعلان من بيانات الوحدة في ثانية، وسجّل فين نزّلته، وشوف مين محتاج يتنزل تاني.</p>
+  <div class="box"><h2>اعمل إعلان</h2>
+    <div class="fg"><select id="adUnit" aria-label="الوحدة"></select>
+      <select id="adStyle" aria-label="شكل الإعلان"><option value="points">نقط من غير إيموجي</option><option value="compare">مقارنة (بدل ما...)</option><option value="question">سؤال يشد</option><option value="emoji">إيموجي</option><option value="short">قصير للستوري</option></select></div>
+    <form id="adNew" class="fg" hidden onsubmit="return false">
+      <select name="kind" aria-label="النوع"><option value="flat">شقة</option><option value="share">سهم اتحاد ملاك</option><option value="floor">دور كامل</option><option value="shop">محل</option><option value="land">أرض</option></select>
+      <input name="title" placeholder="العنوان: شقة 116م بتقسيمة ممتازة" aria-label="العنوان">
+      <input name="region" placeholder="المنطقة" aria-label="المنطقة"><input name="address" placeholder="علامة مميزة / شارع" aria-label="العنوان بالتفصيل">
+      <input name="size" placeholder="المساحة" aria-label="المساحة"><input name="rooms" placeholder="الغرف" aria-label="الغرف">
+      <input name="baths" placeholder="الحمامات" aria-label="الحمامات"><input name="floor" placeholder="الدور" aria-label="الدور">
+      <input name="facing" placeholder="الواجهة" aria-label="الواجهة"><input name="finish" placeholder="التشطيب" aria-label="التشطيب">
+      <input name="delivery" placeholder="الاستلام" aria-label="الاستلام"><input name="total" placeholder="السعر الإجمالي" aria-label="السعر">
+      <input name="down" placeholder="المقدم" aria-label="المقدم"><input name="inst" placeholder="الباقي / الأقساط" aria-label="الأقساط">
+      <textarea name="feat" class="wide" rows="3" placeholder="مميزات تانية، كل واحدة في سطر" aria-label="مميزات"></textarea>
+      <button type="button" class="btn2" id="adToUnit">احفظها كوحدة في الموقع</button>
+    </form>
+    <pre class="tpl" id="adOut"></pre>
+    <div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="adCopy" type="button">انسخ الإعلان</button></div>
+    <form id="adLog" class="fg"><input name="place" required placeholder="نزّلته فين؟ (اسم الجروب)" aria-label="مكان النشر"><input name="url" type="url" placeholder="لينك البوست (اختياري)" aria-label="لينك البوست"><input name="posted" type="date" aria-label="تاريخ النشر"><button class="btn2" type="submit">سجّل إنه اتنزل</button></form>
+  </div>
+  <div class="box"><h2>كل وحدة اتنزلت إمتى</h2><p class="sub" style="margin:0">الأحمر عدّى عليه أكتر من 3 أيام، فنزّله تاني بأول سطر مختلف.</p><div id="adAge" class="al"></div></div>
+  <div class="box"><h2>آخر الإعلانات اللي سجلتها</h2><div id="adList" class="al"></div></div>
+</section>
+
+
+<section id="videas" class="view wrap" hidden>
+  <h1>أفكار</h1><p class="sub">احفظ أي إعلان أو صورة أو معلومة عجبتك عشان ترجعلها وتتعلم منها.</p>
+  <div class="box"><h2>اتفرج على إعلانات الشركات الكبيرة</h2>
+    <p class="sub" style="margin:0">مكتبة إعلانات فيسبوك بتوريك كل الإعلانات الممولة اللي شغالة دلوقتي لأي شركة. افتح، واتفرج على أول سطر، وعلى الصور والفيديوهات، والعروض. ولو حاجة عجبتك، احفظها تحت.</p>
+    <div class="pipe" id="adLib"></div>
+    <details><summary style="font-weight:700;cursor:pointer">تبص على إيه وإنت بتتفرج؟</summary><ul>
+      <li><b>أول سطر:</b> بيبدأ بسؤال، ولا رقم، ولا مشكلة؟</li><li><b>العرض:</b> مقدم، أو قسط شهري، أو خصم كاش، أو مدة تقسيط؟</li>
+      <li><b>الصورة أو الفيديو:</b> بيورّي الوحدة، ولا الكمبوند، ولا ناس عايشة فيه؟</li><li><b>الإعلان بيطلب إيه في الآخر:</b> واتساب، ولا فورم، ولا اتصال؟</li>
+      <li><b>الإعلانات اللي بقالها شغالة كتير</b> غالبًا هي اللي بتجيب نتيجة، لأن الشركة مكمّلة تدفع فيها.</li></ul></details>
+  </div>
+  <div class="box"><h2>+ احفظ فكرة</h2>
+    <form id="ideaForm" class="fg">
+      <input name="title" placeholder="عنوان قصير: إعلان بالم هيلز بالسؤال" aria-label="العنوان">
+      <input name="url" type="url" placeholder="لينك (اختياري)" aria-label="اللينك">
+      <select name="tag" aria-label="النوع"><option>إعلان عجبني</option><option>أول سطر</option><option>صورة / تصميم</option><option>فيديو</option><option>معلومة عقارات</option><option>رد على عميل</option><option>تاني</option></select>
+      <label style="display:grid;gap:4px;font-size:14px">صور (اختياري)<input name="files" type="file" accept="image/*" multiple></label>
+      <textarea name="note" class="wide" rows="3" placeholder="إيه اللي عجبك فيه؟ وهتستخدمه إزاي؟ (تقدر تلزق نص الإعلان هنا)" aria-label="ملاحظة"></textarea>
+      <button class="btn" type="submit" id="ideaSave">احفظ</button>
+    </form>
+  </div>
+  <div class="pipe" id="ideaTags" style="margin-bottom:14px"></div>
+  <input type="search" id="ideaQ" placeholder="دوّر في أفكارك" aria-label="بحث في الأفكار" style="min-height:44px;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--card);color:var(--ink);width:100%;margin-bottom:14px">
+  <div class="lgrid" id="ideaList"></div>
+</section>
+<section id="vlearn" class="view wrap lt" hidden>
+  <h1>اتعلم</h1><p class="sub">كل اللي محتاج تعرفه عشان ترد على العميل بثقة. دوّر على أي كلمة.</p>
+  <input type="search" id="ltQ" placeholder="دوّر: تحميل، نص تشطيب، عقد..." aria-label="بحث في الدليل" style="min-height:44px;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--card);color:var(--ink);width:100%;margin-bottom:14px">
+  <div class="ltnav"><a href="#learn" data-jump="lt-golden">القاعدة الذهبية</a><a href="#learn" data-jump="lt-terms">المصطلحات</a><a href="#learn" data-jump="lt-build">البنا بيحصل إزاي</a><a href="#learn" data-jump="lt-cost">تكلفة البنا</a><a href="#learn" data-jump="lt-faq">أسئلة العملاء</a><a href="#learn" data-jump="lt-obj">الاعتراضات</a><a href="#learn" data-jump="lt-check">اسأل المطور</a><a href="#learn" data-jump="lt-call">سكريبت المكالمة</a></div>
+  <div id="ltBody"></div>
+</section>
+
+<main id="home">
+<style>
+.hero{background:var(--lake);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:44px 0}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+.hero p{font-size:18px;opacity:.92;max-width:34em;margin:16px 0 22px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:8px 0 36px}
+.stats b{display:block;font:800 34px Cairo;color:var(--coral)}.stats span{opacity:.85;font-size:15px}
+.btn{background:var(--coral);color:#fff;border:0;border-radius:999px;padding:12px 24px;font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.btn:disabled{opacity:.6}
+.hero svg{width:100%;height:auto;display:block;align-self:end}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:520px;margin:auto}}
+</style>
+<header class="hero" id="hero"><div class="wrap">
+  <div>
+    <h1>وحدتك في الفيوم: سهم، شقة، أو دور كامل</h1>
+    <p>أسهم اتحاد ملاك وشقق جاهزة في دله، ومعهد الأورام، وجنب أبراج تبارك. كل وحدة بصورها وتفاصيلها، وحالة التوفر قدامك.</p>
+    <div class="stats"><div><b id="sAvail">–</b><span>وحدة متاحة</span></div><div><b id="sShares">–</b><span>سهم اتحاد ملاك</span></div><div><b id="sFlats">–</b><span>شقة</span></div></div>
+    <a class="btn" href="#" id="toUnits">شوف الوحدات</a>
+  </div>
+  <svg viewBox="0 0 520 380" role="img" aria-label="رسم لبرج سكني على ناصية شارعين">
+    <circle cx="420" cy="80" r="46" fill="#ff6b4a" opacity=".9"/>
+    <rect x="0" y="330" width="520" height="50" fill="#0a4659"/>
+    <g fill="#1a7290"><rect x="20" y="170" width="90" height="160"/><rect x="420" y="200" width="90" height="130"/></g>
+    <rect x="140" y="60" width="250" height="270" fill="#f4f8f9"/><rect x="140" y="60" width="250" height="18" fill="#ff6b4a"/>
+    <g fill="#0f5c74" id="win"></g>
+    <rect x="140" y="282" width="250" height="48" fill="#d9e7eb"/>
+    <g fill="#ff6b4a"><rect x="152" y="292" width="52" height="38"/><rect x="214" y="292" width="52" height="38"/><rect x="326" y="292" width="52" height="38"/></g>
+    <rect x="276" y="300" width="40" height="30" fill="#0f5c74"/>
+    <line x1="0" y1="356" x2="520" y2="356" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/>
+  </svg>
+</div></header>
+
+<style>
+#dash{background:var(--lake2)}
+#dash .wrap{padding-block:24px;display:grid;gap:16px}
+#dash h2{font-size:22px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.kp button{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;text-align:start;cursor:pointer;color:var(--ink)}
+.kp b{display:block;font:800 28px Cairo;color:var(--hi)}.kp span{font-size:14px;color:var(--mut)}
+.kp button.w b{color:var(--res)}.kp button.on{border-color:var(--coral)}
+.due{display:grid;gap:8px}
+.due div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+</style>
+<section id="dash" hidden><div class="wrap">
+  <h2>لوحة المطور</h2>
+  <div class="kp" id="kp"></div>
+  <div class="due" id="due"></div>
+</div></section>
+
+<style>
+#units .wrap{padding-block:40px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.bar h2{font-size:clamp(26px,3.5vw,36px)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer;font-weight:500}
+.chip[aria-pressed=true]{background:var(--lake);border-color:var(--lake);color:#fff}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.filters select,.filters input,.f input,.f select,.f textarea{min-height:44px;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--card);color:var(--ink);width:100%}
+.filters select{width:auto;flex:0 1 190px}.filters input{flex:1 1 220px;width:auto}
+.addbtn{width:100%;margin-bottom:18px;border:2px dashed var(--coral);background:transparent;color:var(--coral);border-radius:16px;min-height:56px;font-weight:800;cursor:pointer;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;animation:up .5s both}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px #0f5c7426}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card.sold{opacity:.62}.card.sold .pic{filter:grayscale(1)}
+.card>a{text-decoration:none;color:inherit;display:flex;flex-direction:column;flex:1}
+.pic{position:relative;aspect-ratio:16/10;background:var(--lake2);overflow:hidden}
+.pic svg,.pic img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s}.card:hover .pic img{transform:scale(1.06)}
+.badge{position:absolute;top:12px;inset-inline-start:12px;color:#fff;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px}
+.b-available{background:var(--ok)}.b-reserved{background:var(--res)}.b-sold{background:var(--no)}
+.cnt,.code{position:absolute;bottom:10px;background:#0009;color:#fff;font-size:13px;padding:2px 10px;border-radius:8px}
+.cnt{inset-inline-start:12px}.code{inset-inline-end:12px}
+.body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.kind{font-size:14px;color:var(--coral);font-weight:700}
+.card h3{font-size:20px}
+.loc{color:var(--mut);font-size:15px}
+.feat{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.feat li{background:var(--lake2);border-radius:8px;padding:3px 10px;font-size:14px}
+.price{border-top:1px dashed var(--line);padding-top:10px;margin-top:auto}
+.price b{font:800 19px Cairo;color:var(--hi)}.price small{display:block;color:var(--mut);font-size:14px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;padding:0 18px 18px}
+.tools select{flex:1 1 110px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:6px 10px}
+.tb{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.tb.del{color:var(--no);border-color:#b8445a66}
+.warns{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 10px}
+.warns span{background:var(--warn);color:var(--res);font-size:13px;font-weight:700;padding:2px 10px;border-radius:8px}
+.msg{grid-column:1/-1;text-align:center;color:var(--mut);padding:40px}
+</style>
+<section id="units"><div class="wrap">
+  <div class="bar"><h2>الوحدات</h2><div class="chips" id="kinds"></div></div>
+  <div class="filters">
+    <input id="q" type="search" placeholder="دوّر: دله، 150م، استلام فوري..." aria-label="بحث">
+    <select id="region" aria-label="المنطقة"></select>
+    <select id="status" aria-label="الحالة"><option value="">كل الحالات</option><option value="available">متاح</option><option value="reserved">محجوز</option><option value="sold">اتباع</option></select>
+    <select id="sort" aria-label="الترتيب"><option value="new">الأحدث</option><option value="avail">المتاح الأول</option><option value="size">المساحة الأكبر</option></select>
+  </div>
+  <button class="addbtn" id="addBtn" hidden>+ إضافة وحدة جديدة</button>
+  <div class="grid" id="grid"><p class="msg">بنحمّل الوحدات...</p></div>
+</div></section>
+</main>
+
+<style>
+#detail{padding-block:24px 48px}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;text-decoration:none;color:var(--hi);margin-bottom:12px}
+.gal{position:relative;border-radius:20px;overflow:hidden;background:var(--lake2)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+.track>*{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:16/9;min-width:0}
+.track img,.track svg{width:100%;height:100%;object-fit:cover;display:block}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:#000a;color:#fff;font-size:22px;cursor:pointer}
+.gnav.p{inset-inline-start:12px}.gnav.n{inset-inline-end:12px}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding:10px 0}
+.thumbs button{flex:0 0 92px;height:62px;border-radius:10px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:var(--lake2)}
+.thumbs button.on{border-color:var(--coral)}.thumbs img{width:100%;height:100%;object-fit:cover}
+.dg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;margin-top:18px;align-items:start}
+.dg h1{font-size:clamp(28px,4vw,42px);margin:6px 0 8px}
+.dg h2{font-size:22px;margin:22px 0 8px}
+.specs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:10px;list-style:none;padding:0;margin:18px 0 0}
+.specs li{background:var(--lake2);border-radius:12px;padding:10px 14px}
+.specs small{display:block;color:var(--mut);font-size:13px}.specs b{font-weight:700}
+.desc{white-space:pre-line;margin:0}
+.side{position:sticky;top:84px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:12px}
+.pr{display:grid;gap:4px;border-bottom:1px dashed var(--line);padding-bottom:12px}
+.pr small{color:var(--mut)}.pr .big{font:800 26px Cairo;color:var(--hi)}
+.btn2{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-height:44px;padding:8px 16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.priv{background:var(--warn);border-radius:16px;padding:16px;margin-top:22px;display:grid;gap:10px}
+.priv h2{margin:0;font-size:20px}
+.lead{background:var(--card);border-radius:12px;padding:10px 12px;display:grid;gap:4px}
+.lead .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:700}
+.lf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px}
+.lf input,.lf select{min-height:44px;font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--card);color:var(--ink)}
+@media(max-width:820px){.dg{grid-template-columns:1fr}.side{position:static}}
+</style>
+<section id="detail" class="wrap" hidden></section>
+
+<style>
+#contact{background:var(--lake);color:#fff}
+#contact .wrap{padding-block:44px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+#contact h2{font-size:clamp(26px,3.5vw,38px)}#contact p{opacity:.9;margin:8px 0 0}
+.tel{font:800 26px Cairo;direction:ltr;display:inline-block;margin-top:10px;text-decoration:none}
+footer{background:#08333f;color:#cfe3e9;font-size:14px}footer .wrap{padding-block:18px}
+.fab{position:fixed;bottom:18px;inset-inline-end:18px;z-index:9;width:60px;height:60px;border-radius:50%;background:#25d366;color:#05351c;display:grid;place-items:center;font:800 15px Cairo;text-decoration:none;box-shadow:0 10px 30px #0005;animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #25d36699}50%{box-shadow:0 0 0 14px #25d36600}}
+.toast{position:fixed;bottom:90px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:999px;opacity:0;transition:.3s;z-index:30;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:720px){#contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap">
+  <div><h2>عايز تعاين؟ كلّمنا ونحدد معاد</h2><p>ابعت كود الوحدة على واتساب، وهنرد عليك بالتفاصيل والسعر النهائي.</p>
+    <a class="tel" href="tel:01002412572">0100 241 2572</a></div>
+  <a class="wa" href="https://wa.me/201140851039" target="_blank" rel="noopener">كلّمنا واتساب</a>
+</div></section>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>عقارات الفيوم · الأسعار وحالة التوفر بتتحدّث باستمرار، فاسأل قبل المعاينة.</span><a href="#" id="loginLink" style="color:#cfe3e9">دخول المطور</a></div></footer>
+<dialog id="login" aria-label="دخول المطور"><form class="f" id="loginForm"><h2>دخول المطور</h2><label>الإيميل<input id="loginEmail" type="email" required autocomplete="email"></label><p id="loginMsg" style="margin:0;color:var(--mut)">هنبعتلك لينك دخول على الإيميل، من غير باسورد.</p><div class="fa"><button type="button" class="btn2" id="loginClose">قفل</button><button class="btn" id="loginBtn">ابعت اللينك</button></div></form></dialog>
+<a class="fab" href="https://wa.me/201140851039" target="_blank" rel="noopener" aria-label="كلمنا واتساب">واتس</a>
+<div class="toast" id="toast" role="status"></div>
+
+<style>
+dialog{border:0;border-radius:20px;padding:0;max-width:min(760px,96vw);width:100%;max-height:92vh;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#04161cb3}
+.f{padding:22px;display:grid;gap:14px}
+.f h2{font-size:24px}
+.f fieldset{border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:12px;margin:0}
+.f legend{font:800 16px Cairo;padding:0 6px;color:var(--hi)}
+.f label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.f .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}
+.f small{color:var(--mut);font-weight:400}
+.f .pv{background:var(--warn)}
+.phs{display:flex;gap:8px;flex-wrap:wrap}
+.ph{position:relative;width:96px;height:72px;border-radius:10px;overflow:hidden;background:var(--lake2)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph button{position:absolute;top:3px;inset-inline-end:3px;width:26px;height:26px;border-radius:50%;border:0;background:#000b;color:#fff;cursor:pointer;line-height:1}
+.ph .mv{inset-inline-end:auto;inset-inline-start:3px}
+.fa{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;position:sticky;bottom:0;background:var(--card);padding-block:10px}
+</style>
+<dialog id="dlg" aria-label="بيانات الوحدة">
+<form class="f" id="form" novalidate>
+  <h2 id="fTitle">إضافة وحدة</h2>
+  <fieldset><legend>الأساسيات</legend>
+    <div class="two">
+      <label>النوع<select id="fKind"><option value="share">سهم اتحاد ملاك</option><option value="flat">شقة</option><option value="floor">دور كامل</option><option value="shop">محل</option></select></label>
+      <label>الحالة<select id="fStatus"><option value="available">متاح</option><option value="reserved">محجوز</option><option value="sold">اتباع</option></select></label>
+    </div>
+    <label>العنوان اللي بيظهر للعميل<input id="fTitleIn" placeholder="مثلاً: شقة 150م بحري، استلام فوري (لو سبته فاضي هيتكتب لوحده)"></label>
+  </fieldset>
+  <fieldset><legend>المكان</legend>
+    <div class="two">
+      <label>المنطقة <small>(للفلتر)</small><input id="fRegion" list="regions" placeholder="دله، معهد الأورام..."><datalist id="regions"></datalist></label>
+      <label>العنوان بالتفصيل <small>(علامة مميزة أو شارع)</small><input id="fAddress" placeholder="عند مدرسة الزراعة، شارع 12م"></label>
+    </div>
+  </fieldset>
+  <fieldset><legend>المواصفات</legend>
+    <div class="two">
+      <label>المساحة<input id="fSize" placeholder="150م صافي"></label>
+      <label>الغرف<input id="fRooms" placeholder="3 غرف وريسبشن"></label>
+      <label>الحمامات<input id="fBaths" placeholder="2"></label>
+      <label>الدور<input id="fFloor" placeholder="التاني"></label>
+      <label>الواجهة<input id="fFacing" placeholder="بحري"></label>
+      <label>التشطيب<input id="fFinish" placeholder="نص تشطيب"></label>
+      <label>الترخيص<input id="fLicense" placeholder="مرخصة"></label>
+      <label>الاستلام<input id="fDelivery" placeholder="فوري / تحت الإنشاء"></label>
+    </div>
+    <label>مميزات تانية <small>(كل ميزة في سطر)</small><textarea id="fFeat" rows="3" placeholder="محل 15م&#10;بدروم 17م&#10;2 أسانسير"></textarea></label>
+  </fieldset>
+  <fieldset><legend>السعر والدفع</legend>
+    <div class="two">
+      <label>السعر الإجمالي<input id="fTotal" placeholder="مليون و800 ألف"></label>
+      <label>المقدم<input id="fDown" placeholder="مليون و200 ألف"></label>
+      <label>الباقي / الأقساط<input id="fInst" placeholder="مليون دفعات مع المباني"></label>
+    </div>
+    <label>ملاحظة على الدفع <small>(اختياري)</small><input id="fPayNote" placeholder="من غير فوايد، قابل للتفاوض..."></label>
+  </fieldset>
+  <fieldset><legend>الوصف والصور</legend>
+    <label>وصف الوحدة<textarea id="fDesc" rows="4" placeholder="اكتب وصف بيشرح الوحدة للعميل"></textarea></label>
+    <label>الصور <small>(أول صورة هي الغلاف، والنجمة ★ تخلي أي صورة غلاف)</small><input id="fFiles" type="file" accept="image/*" multiple></label>
+    <div class="phs" id="phs"></div>
+  </fieldset>
+  <fieldset class="pv"><legend>خاص بيك (العميل مش بيشوفه)</legend>
+    <label>لينك البوست<input id="pPost" type="url" placeholder="https://www.facebook.com/..."></label>
+    <div class="two">
+      <label>المصدر / المالك<input id="pSource" placeholder="شريف أحمد"></label>
+      <label>العمولة<input id="pComm" placeholder="2.5%"></label>
+    </div>
+    <label>ملاحظات<textarea id="pNotes" rows="3" placeholder="آخر سعر ينفع ننزل له، مواعيد المعاينة..."></textarea></label>
+  </fieldset>
+  <div class="fa"><button type="button" class="btn2" id="fCancel">إلغاء</button><button type="submit" class="btn" id="fSave">حفظ</button></div>
+</form>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script>
+{
+const T='https://wa.me/201140851039',TEL='01002412572',DAY=864e5;
+const K={all:'الكل',share:'أسهم',flat:'شقق',floor:'أدوار',shop:'محلات',fav:'♥ المفضلة'};
+const KN={share:'سهم اتحاد ملاك',flat:'شقة',floor:'دور كامل',shop:'محل'};
+const S={available:'متاح',reserved:'محجوز',sold:'اتباع'};
+const ST={new:'جديد',talk:'اتكلمنا',visit:'معاينة',nego:'تفاوض',won:'اشترى',lost:'مش مهتم'};
+const SPEC=[['size','المساحة'],['rooms','الغرف'],['baths','الحمامات'],['floor','الدور'],['facing','الواجهة'],['finish','التشطيب'],['license','الترخيص'],['delivery','الاستلام']];
+const PAL=[['#0f5c74','#ff6b4a'],['#13708c','#ffb347'],['#0b4f63','#ff8a6b'],['#1a6d7f','#ffd166']];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>typeof u==='string'&&(/^img\/[\w-]+\.jpg$/.test(u)||/^\/_blob\/[\w-]+$/.test(u)||/^https:\/\//.test(u));
+const httpsOnly=u=>/^https:\/\//.test(u||'')?u:'';
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2200)};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+let U=[],P={},kind='all',admin=false,sb=null,kpF='';
+let fav=new Set();try{fav=new Set(JSON.parse(localStorage.getItem('fav')||'[]'))}catch(e){}
+const saveFav=()=>{try{localStorage.setItem('fav',JSON.stringify([...fav]))}catch(e){}};
+function art(u){
+  let h=0;for(const c of u.id)h+=c.charCodeAt(0);const [a,b]=PAL[h%4],rows=u.kind==='flat'?6:9,w=[];
+  for(let r=0;r<rows;r++)for(let i=0;i<5;i++)w.push(`<rect x="${128+i*30}" y="${36+r*20}" width="16" height="11" rx="2" fill="${(r*5+i+h)%7?'#cfe2e8':b}"/>`);
+  return `<svg viewBox="0 0 400 250" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="${a}"/><circle cx="${300-h%60}" cy="58" r="28" fill="${b}" opacity=".85"/><rect x="30" y="130" width="70" height="130" fill="#ffffff22"/><rect x="300" y="140" width="70" height="130" fill="#ffffff1a"/>${w.join('')}<rect y="226" width="400" height="24" fill="#00000033"/></svg>`;
+}
+const photos=u=>(u.photos||[]).filter(okUrl);
+const cover=u=>{const p=photos(u)[0];return p?`<img src="${esc(p)}" alt="" loading="lazy">`:art(u)};
+const mainPrice=u=>u.total?['السعر',u.total]:u.down?['المقدم',u.down]:['',''];
+const quick=u=>[u.size,u.rooms,u.baths&&(u.baths+' حمام'),u.facing,u.finish,u.delivery].filter(Boolean);
+const missing=u=>{const m=[];if(!u.total&&!u.down)m.push('ناقص السعر');if(!photos(u).length)m.push('من غير صور');if(!P[u.id]?.postUrl)m.push('من غير لينك بوست');if(u.status==='available'&&Date.now()-(u.updated||0)>30*DAY)m.push('مااتحدثتش من شهر');return m};
+const waMsg=(u,t)=>T+'?text='+encodeURIComponent(`مساء الخير، ${t} ${KN[u.kind]||''} كود ${u.id}: ${u.title}`);
+const sizeNum=u=>parseFloat(String(u.size||'').replace(/[^\d.]/g,''))||0;
+
+/* ---------- list ---------- */
+$('kinds').innerHTML=Object.entries(K).map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
+$('kinds').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;kind=b.dataset.k;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));draw()});
+['q','region','status','sort'].forEach(i=>$(i).addEventListener('input',draw));
+$('toUnits').onclick=e=>{e.preventDefault();$('units').scrollIntoView({behavior:'smooth'})};
+function regions(){
+  const rs=[...new Set(U.map(u=>u.region).filter(Boolean))].sort();const cur=$('region').value;
+  $('region').innerHTML='<option value="">كل المناطق</option>'+rs.map(r=>`<option${r===cur?' selected':''}>${esc(r)}</option>`).join('');
+  $('regions').innerHTML=rs.map(r=>`<option value="${esc(r)}">`).join('');
+}
+function draw(){
+  const q=$('q').value.trim(),rg=$('region').value,st=$('status').value,so=$('sort').value;
+  let L=U.filter(u=>(kind==='all'||u.kind===kind||(kind==='fav'&&fav.has(u.id)))&&(!rg||u.region===rg)&&(!st||u.status===st)
+    &&(!q||[u.id,u.title,u.region,u.address,u.total,u.down,u.inst,u.desc,...quick(u),...(u.feat||[]),admin?P[u.id]?.notes:''].join(' ').includes(q))
+    &&(!admin||!kpF||(kpF==='miss'?missing(u).length:kpF==='leads'?LEADS.some(l=>l.unit_id===u.id):u.status===kpF)));
+  L.sort((a,b)=>so==='size'?sizeNum(b)-sizeNum(a):so==='avail'?((a.status!=='available')-(b.status!=='available'))||(b.created||0)-(a.created||0):(b.created||0)-(a.created||0));
+  if(!admin)L.sort((a,b)=>(a.status==='sold')-(b.status==='sold'));
+  $('grid').innerHTML=L.length?L.map((u,ix)=>{const [pl,pv]=mainPrice(u),pr=P[u.id]||{},ms=admin?missing(u):[];return `<div class="card ${u.status==='sold'?'sold':''}" style="animation-delay:${Math.min(ix,8)*60}ms">
+    <a href="#${esc(u.id)}"><div class="pic">${cover(u)}<span class="badge b-${esc(u.status)}">${S[u.status]||''}</span>${photos(u).length>1?`<span class="cnt">📷 ${photos(u).length}</span>`:''}<span class="code">${esc(u.id)}</span></div>
+    <div class="body"><span class="kind">${KN[u.kind]||''}</span><h3>${esc(u.title)}</h3><span class="loc">📍 ${esc(u.region)}${u.address?'، '+esc(u.address):''}</span>
+    <ul class="feat">${quick(u).slice(0,4).map(f=>`<li>${esc(f)}</li>`).join('')}</ul>
+    <div class="price">${pv?`<small>${pl}</small><b>${esc(pv)}</b>`:'<b>اسأل عن السعر</b>'}${u.inst?`<small>${esc(u.inst)}</small>`:''}</div></div></a>
+    ${admin?`${ms.length?`<div class="warns">${ms.map(m=>`<span>${m}</span>`).join('')}</div>`:''}<div class="tools"><select data-st="${esc(u.id)}" aria-label="حالة ${esc(u.title)}">${Object.entries(S).map(([k,v])=>`<option value="${k}"${k===u.status?' selected':''}>${v}</option>`).join('')}</select><button class="tb" data-edit="${esc(u.id)}">تعديل</button><button class="tb" data-dup="${esc(u.id)}">نسخ</button>${httpsOnly(pr.postUrl)?`<a class="tb" href="${esc(pr.postUrl)}" target="_blank" rel="noopener">البوست ↗</a>`:''}<button class="tb del" data-del="${esc(u.id)}">حذف</button></div>`
+    :`<div class="tools"><a class="wa" style="flex:1" href="${waMsg(u,'عايز تفاصيل')}" target="_blank" rel="noopener">${u.status==='sold'?'اتباعت':'اسأل على الوحدة'}</a><button class="tb" data-fav="${esc(u.id)}" aria-label="المفضلة">${fav.has(u.id)?'♥':'♡'}</button></div>`}
+  </div>`}).join(''):`<p class="msg">${U.length?'مفيش وحدات بالمواصفات دي. جرّب فلتر تاني.':'لسه مفيش وحدات.'}</p>`;
+}
+function stats(){
+  const c=(el,n)=>{let i=0;const s=()=>{el.textContent=Math.round(i);if(i<n){i+=Math.max(n/30,.25);requestAnimationFrame(s)}else el.textContent=n};s()};
+  c($('sAvail'),U.filter(u=>u.status==='available').length);c($('sShares'),U.filter(u=>u.kind==='share').length);c($('sFlats'),U.filter(u=>u.kind==='flat').length);
+}
+function dash(){
+  if(!admin)return;
+  const n=s=>U.filter(u=>u.status===s).length;
+  const open=LEADS.filter(l=>!['won','lost'].includes(l.stage));
+  const items=[['available','متاح',n('available')],['reserved','محجوز',n('reserved')],['sold','اتباع',n('sold')],['miss','محتاجة استكمال',U.filter(u=>missing(u).length).length,'w'],['leads','وحدات عليها عملاء',U.filter(u=>LEADS.some(l=>l.unit_id===u.id)).length]];
+  $('kp').innerHTML=items.map(([k,l,v,c])=>`<button data-kp="${k}" class="${c||''} ${kpF===k?'on':''}"><b>${v}</b><span>${l}</span></button>`).join('')+`<a href="#crm" class="tb" style="border-radius:14px;flex-direction:column;align-items:flex-start;padding:12px 14px;min-height:auto"><b style="font:800 28px Cairo;color:var(--hi)">${open.length}</b><span style="font-size:14px;color:var(--mut)">عملاء لسه مفتوحين ←</span></a>`;
+  const due=open.filter(l=>l.next_date&&l.next_date<=today());
+  const stale=U.filter(u=>u.status==='available').filter(u=>{const d=ADS.filter(a=>a.unit_id===u.id).map(a=>a.posted).sort().pop();return !d||daysAgo(d)>3}).length;
+  $('due').innerHTML=`<div><span>📞 <b>${due.length}</b> عميل محتاج متابعة النهارده</span><a href="#crm">افتح العملاء</a></div><div><span>📣 <b>${stale}</b> وحدة محتاجة تتنزل تاني</span><a href="#ads">افتح الإعلانات</a></div><div><span>📘 مش عارف ترد على سؤال؟</span><a href="#learn">افتح الدليل</a></div>`;
+}
+$('kp').addEventListener('click',e=>{const b=e.target.closest('[data-kp]');if(!b)return;kpF=kpF===b.dataset.kp?'':b.dataset.kp;dash();draw();$('units').scrollIntoView({behavior:'smooth'})});
+
+/* ---------- detail page ---------- */
+function showDetail(id){
+  const u=U.find(x=>x.id===id);
+  if(!u){$('detail').hidden=true;$('home').hidden=false;return}
+  const Ph=photos(u),pr=P[u.id]||{},specs=SPEC.filter(([k])=>u[k]);
+  $('home').hidden=true;$('detail').hidden=false;
+  $('detail').innerHTML=`<a class="back" href="#">→ كل الوحدات</a>
+  <div class="gal"><div class="track" id="track">${Ph.length?Ph.map((p,i)=>`<div><img src="${esc(p)}" alt="صورة ${i+1} من ${esc(u.title)}"></div>`).join(''):`<div>${art(u)}</div>`}</div>
+  ${Ph.length>1?'<button class="gnav p" data-g="-1" aria-label="السابقة">›</button><button class="gnav n" data-g="1" aria-label="التالية">‹</button>':''}</div>
+  ${Ph.length>1?`<div class="thumbs" id="thumbs">${Ph.map((p,i)=>`<button data-t="${i}" class="${i?'':'on'}" aria-label="صورة ${i+1}"><img src="${esc(p)}" alt=""></button>`).join('')}</div>`:''}
+  <div class="dg"><div>
+    <span class="kind">${KN[u.kind]||''} · كود ${esc(u.id)}</span>
+    <h1>${esc(u.title)}</h1><div class="loc">📍 ${esc(u.region)}${u.address?'، '+esc(u.address):''}</div>
+    ${specs.length?`<ul class="specs">${specs.map(([k,l])=>`<li><small>${l}</small><b>${esc(u[k])}${k==='baths'&&/^\d+$/.test(u[k])?' حمام':''}</b></li>`).join('')}</ul>`:''}
+    ${u.desc?`<h2>عن الوحدة</h2><p class="desc">${esc(u.desc)}</p>`:''}
+    ${(u.feat||[]).length?`<h2>مميزات</h2><ul class="feat">${u.feat.map(f=>`<li>✔ ${esc(f)}</li>`).join('')}</ul>`:''}
+    ${admin?privBox(u,pr):''}
+  </div>
+  <aside class="side"><span class="badge b-${esc(u.status)}" style="position:static;justify-self:start">${S[u.status]||''}</span>
+    <div class="pr">${u.total?`<small>السعر الإجمالي</small><div class="big">${esc(u.total)}</div>`:''}${u.down?`<small>المقدم</small><div class="big" style="font-size:${u.total?'20px':'26px'}">${esc(u.down)}</div>`:''}${!u.total&&!u.down?'<div class="big">اسأل عن السعر</div>':''}
+    ${u.inst?`<small>الباقي</small><div>${esc(u.inst)}</div>`:''}${u.payNote?`<small>${esc(u.payNote)}</small>`:''}</div>
+    ${u.status==='sold'?'<p style="margin:0;color:var(--mut)">الوحدة دي اتباعت. كلّمنا ونرشحلك وحدة شبهها.</p>':''}
+    <a class="wa" href="${waMsg(u,u.status==='sold'?'عايز وحدة شبه':'عايز أحجز معاينة')}" target="_blank" rel="noopener">${u.status==='sold'?'رشحلي وحدة شبهها':'احجز معاينة على واتساب'}</a>
+    <a class="btn2" href="tel:${TEL}">اتصل: ${TEL}</a>
+    <button class="btn2" data-copy="${esc(u.id)}">انسخ الإعلان</button>
+    <button class="btn2" data-link="${esc(u.id)}">انسخ لينك الوحدة</button>
+    <button class="btn2" data-fav="${esc(u.id)}">${fav.has(u.id)?'♥ في المفضلة':'♡ احفظ في المفضلة'}</button>
+    ${admin?`<button class="btn2" data-edit="${esc(u.id)}">تعديل الوحدة</button>`:''}
+  </aside></div>`;
+  const tr=$('track');
+  if(tr&&Ph.length>1)tr.addEventListener('scroll',()=>{const i=curSlide();document.querySelectorAll('#thumbs button').forEach((b,j)=>b.classList.toggle('on',i===j))},{passive:true});
+}
+function privBox(u,pr){
+  const L=LEADS.filter(l=>l.unit_id===u.id);
+  return `<div class="priv"><h2>خاص بيك</h2>
+  ${httpsOnly(pr.postUrl)?`<a class="tb" style="justify-self:start" href="${esc(pr.postUrl)}" target="_blank" rel="noopener">افتح البوست ↗</a>`:'<span>مفيش لينك بوست.</span>'}
+  ${pr.source?`<div><b>المصدر:</b> ${esc(pr.source)}</div>`:''}${pr.comm?`<div><b>العمولة:</b> ${esc(pr.comm)}</div>`:''}${pr.notes?`<div class="desc"><b>ملاحظات:</b> ${esc(pr.notes)}</div>`:''}
+  <b>العملاء اللي سألوا عليها (${L.length})</b>
+  ${L.map(l=>`<div class="lead"><div class="top"><span>${esc(l.name)}${l.phone?' · <a href="tel:'+esc(l.phone)+'">'+esc(l.phone)+'</a>':''}</span><span>${STG[l.stage]||''}${l.next_date?' · متابعة '+esc(l.next_date):''}</span></div></div>`).join('')}
+  <a class="btn" style="justify-self:start" href="#crm" data-newlead="${esc(u.id)}">+ سجّل عميل للوحدة دي</a>
+  </div>`;
+}
+const curSlide=()=>{const tr=$('track');return tr?Math.round(Math.abs(tr.scrollLeft)/tr.clientWidth):0};
+const goSlide=i=>{const tr=$('track');if(!tr)return;const n=tr.children.length;i=(i+n)%n;tr.children[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'})};
+addEventListener('keydown',e=>{if($('detail').hidden||$('dlg').open||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName))return;if(e.key==='ArrowLeft')goSlide(curSlide()+1);if(e.key==='ArrowRight')goSlide(curSlide()-1)});
+let lastHash='';
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1));if(admin&&['crm','ads','learn','ideas'].includes(h)){if(h!==lastHash)scrollTo(0,0);showView(h)}else{for(const x of ['crm','ads','learn','ideas'])$('v'+x).hidden=true;if(h&&U.some(u=>u.id===h)){if(h!==lastHash)scrollTo(0,0);showDetail(h)}else{$('detail').hidden=true;$('home').hidden=false}document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.tab==='units'?'page':'false'))}lastHash=h};
+addEventListener('hashchange',route);
+
+/* ---------- writes ---------- */
+const savePriv=async(id,patch)=>{const cur=P[id]||{};const next={...cur,...patch};const {error}=await sb.from('unit_private').upsert({id,post_url:next.postUrl||null,source:next.source||null,comm:next.comm||null,notes:next.notes||null,leads:next.leads||[],updated:new Date().toISOString()});if(error)throw error;P[id]=next};
+const adText=u=>[`🏠 ${u.title}`,`📍 ${u.region}${u.address?'، '+u.address:''}`,...quick(u).map(f=>'✅ '+f),...(u.feat||[]).map(f=>'✅ '+f),u.total?`💰 السعر: ${u.total}`:'',u.down?`💵 المقدم: ${u.down}`:'',u.inst?`📆 ${u.inst}`:'',`📞 للمعاينة: ${TEL}`,`💬 ${T}`].filter(Boolean).join('\n');
+const copy=async t=>{try{await navigator.clipboard.writeText(t);toast('اتنسخ ✓')}catch(e){toast('مقدرتش أنسخ، جرّب تاني')}};
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('[data-fav],[data-copy],[data-link],[data-edit],[data-dup],[data-del],[data-g],[data-t],[data-ld],[data-retry]');if(!t)return;
+  const d=t.dataset;
+  if(d.retry!==undefined){$('grid').innerHTML='<p class="msg">بنحمّل الوحدات...</p>';init()}
+  else if(d.fav){fav.has(d.fav)?fav.delete(d.fav):fav.add(d.fav);saveFav();toast(fav.has(d.fav)?'اتحفظت ♥':'اتشالت من المفضلة');draw();if(!$('detail').hidden)showDetail(d.fav)}
+  else if(d.copy)copy(adText(U.find(u=>u.id===d.copy)));
+  else if(d.link)copy(location.href.split('#')[0]+'#'+d.link);
+  else if(d.edit)openForm(U.find(u=>u.id===d.edit));
+  else if(d.dup){const u=U.find(x=>x.id===d.dup);openForm({...u,id:null,status:'available',title:u.title+' (نسخة)'},P[u.id]?{...P[u.id],leads:[],postUrl:''}:null,true)}
+  else if(d.del){if(d.sure!=='1'){t.dataset.sure='1';t.textContent='متأكد؟ اضغط تاني';setTimeout(()=>{if(t.isConnected){t.dataset.sure='';t.textContent='حذف'}},3000);return}
+    try{const {error}=await sb.from('units').delete().eq('id',d.del);if(error)throw error;U=U.filter(u=>u.id!==d.del);refresh();toast('اتحذفت '+d.del)}catch(err){console.warn(err);toast('الحذف مانفعش')}}
+  else if(d.ld!==undefined){const L=[...(P[d.u]?.leads||[])];L.splice(+d.ld,1);try{await savePriv(d.u,{leads:L});showDetail(d.u);dash()}catch(err){toast('مااتحفظش')}}
+  else if(d.g)goSlide(curSlide()+ +d.g);
+  else if(d.t)goSlide(+d.t);
+});
+document.addEventListener('change',async e=>{
+  const s=e.target.closest('[data-st]');
+  if(s){const u=U.find(x=>x.id===s.dataset.st);try{await saveUnit({...u,status:s.value});toast(`${u.id}: ${S[s.value]}`)}catch(err){toast('مااتحفظش، جرّب تاني');s.value=u.status}return}
+  const ls=e.target.closest('[data-ls]');
+  if(ls){const L=[...(P[ls.dataset.u]?.leads||[])];L[+ls.dataset.ls]={...L[+ls.dataset.ls],stage:ls.value};try{await savePriv(ls.dataset.u,{leads:L});toast('اتحدّث ✓');showDetail(ls.dataset.u);dash()}catch(err){toast('مااتحفظش')}}
+});
+document.addEventListener('submit',async e=>{
+  const f=e.target.closest('[data-lf]');if(!f)return;e.preventDefault();
+  const id=f.dataset.lf,fd=new FormData(f),L=[...(P[id]?.leads||[])];
+  L.push({name:String(fd.get('name')).trim(),phone:String(fd.get('phone')||'').trim(),note:String(fd.get('note')||'').trim(),next:String(fd.get('next')||''),stage:'new',at:Date.now()});
+  try{await savePriv(id,{leads:L});toast('اتسجل العميل ✓');showDetail(id);dash()}catch(err){toast('مااتحفظش')}
+});
+
+/* ---------- unit form ---------- */
+const FM={fTitleIn:'title',fRegion:'region',fAddress:'address',fSize:'size',fRooms:'rooms',fBaths:'baths',fFloor:'floor',fFacing:'facing',fFinish:'finish',fLicense:'license',fDelivery:'delivery',fTotal:'total',fDown:'down',fInst:'inst',fPayNote:'payNote',fDesc:'desc'};
+let editing=null,fPh=[];
+function phDraw(){$('phs').innerHTML=fPh.map((p,i)=>`<div class="ph"><img src="${esc(p)}" alt=""><button type="button" data-rm="${i}" aria-label="شيل الصورة">✕</button>${i?`<button type="button" class="mv" data-mv="${i}" aria-label="خليها الغلاف">★</button>`:''}</div>`).join('')}
+$('phs').addEventListener('click',e=>{const r=e.target.closest('[data-rm]'),m=e.target.closest('[data-mv]');if(r)fPh.splice(+r.dataset.rm,1);if(m){const [x]=fPh.splice(+m.dataset.mv,1);fPh.unshift(x)}phDraw()});
+function openForm(u,pr,dup){
+  editing=u&&u.id?u:null;$('fTitle').textContent=editing?'تعديل '+u.id:dup?'نسخ وحدة':'إضافة وحدة';
+  $('fKind').value=u?.kind||'flat';$('fStatus').value=u?.status||'available';
+  for(const [el,k] of Object.entries(FM))$(el).value=u?.[k]||'';
+  $('fFeat').value=(u?.feat||[]).join('\n');$('fFiles').value='';fPh=photos(u||{});phDraw();
+  pr=pr||(editing?P[editing.id]:null)||{};$('pPost').value=pr.postUrl||'';$('pSource').value=pr.source||'';$('pComm').value=pr.comm||'';$('pNotes').value=pr.notes||'';
+  $('dlg').showModal();
+}
+$('addBtn').onclick=()=>openForm(null);
+$('fCancel').onclick=()=>$('dlg').close();
+$('fFiles').addEventListener('change',async e=>{
+  if(!admin){toast('سجّل دخول كمطور الأول');return}
+  const fs=[...e.target.files];$('fSave').disabled=true;
+  for(const [i,f] of fs.entries()){toast(`بنرفع صورة ${i+1} من ${fs.length}...`);try{fPh.push(await upload(f));phDraw()}catch(err){toast('صورة مااترفعتش: '+(err?.message||''))}}
+  $('fSave').disabled=false;e.target.value='';toast('الصور جاهزة، دوس حفظ');
+});
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const k=$('fKind').value,pre={share:'S',flat:'A',floor:'F',shop:'M'}[k];
+  let id=editing?.id;if(!id){do{id=`${pre}-${Math.random().toString(36).slice(2,6).toUpperCase()}`}while(U.some(u=>u.id===id))}
+  const doc={id,kind:k,status:$('fStatus').value,feat:$('fFeat').value.split('\n').map(s=>s.trim()).filter(Boolean),photos:fPh,created:editing?.created||Date.now(),updated:Date.now()};
+  for(const [el,key] of Object.entries(FM))doc[key]=$(el).value.trim();
+  if(!doc.title)doc.title=[KN[k]||'وحدة',doc.size,doc.region&&('في '+doc.region)].filter(Boolean).join(' ');
+  if(!doc.region)doc.region='الفيوم';
+  const post=$('pPost').value.trim();
+  $('fSave').disabled=true;
+  try{
+    await saveUnit(doc);
+    await savePriv(id,{postUrl:/^https:\/\//.test(post)?post:'',source:$('pSource').value.trim(),comm:$('pComm').value.trim(),notes:$('pNotes').value.trim(),leads:P[id]?.leads||[]});
+    toast(editing?'اتعدلت ✓':'اتضافت ✓ كود '+id);$('dlg').close();$('form').reset();
+  }catch(err){console.warn(err);toast('مااتحفظتش، جرّب تاني')}
+  $('fSave').disabled=false;
+});
+$('admBtn').onclick=()=>{admin=!admin;kpF='';$('admBtn').setAttribute('aria-pressed',admin);$('addBtn').hidden=!admin;$('dash').hidden=!admin;$('hero').hidden=admin;$('tabs').hidden=!admin;dash();draw();route();toast(admin?'وضع المطور شغال':'رجعت لعرض العميل')};
+
+/* ================= مساحة الشغل ================= */
+let LEADS=[],ADS=[],crmStage='open';
+const STG={new:'جديد',talk:'اتكلمنا',visit:'معاينة',nego:'تفاوض',won:'اشترى',lost:'مش مهتم'};
+const waNum=p=>{const d=String(p||'').replace(/\D/g,'');return d.length>=10?(d.startsWith('0')?'2'+d:d):''};
+const daysAgo=d=>Math.floor((Date.parse(today())-Date.parse(d))/DAY);
+const VIEWS=['crm','ads','learn','ideas'];
+function showView(v){
+  for(const x of VIEWS)$('v'+x).hidden=x!==v;
+  if(v){$('home').hidden=true;$('detail').hidden=true}
+  document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.tab===(v||($('detail').hidden?'units':'units'))?'page':'false'));
+  if(v==='crm')drawCRM();if(v==='ads')drawAds();if(v==='learn')drawLearn();if(v==='ideas')drawIdeas();
+}
+async function loadWS(){
+  const [a,b]=await Promise.all([sb.from('leads').select('*').order('created',{ascending:false}),sb.from('ads').select('*').order('posted',{ascending:false})]);
+  if(a.error)console.warn(a.error);else LEADS=a.data;
+  if(b.error)console.warn(b.error);else ADS=b.data;
+}
+const unitOptsAd=sel=>'<option value="__new">✏️ حاجة جديدة مش في القايمة</option>'+unitOpts(sel).replace('<option value="">اختار وحدة</option>','');
+const unitOpts=(sel)=>'<option value="">'+(sel===undefined?'سأل على وحدة معينة؟':'اختار وحدة')+'</option>'+U.filter(u=>u.status!=='sold').map(u=>`<option value="${esc(u.id)}"${u.id===sel?' selected':''}>${esc(u.id)} · ${esc(u.title)}</option>`).join('');
+
+/* ---- العملاء ---- */
+document.addEventListener('click',e=>{const a=e.target.closest('[data-newlead]');if(a)setTimeout(()=>{$('leadUnit').value=a.dataset.newlead;$('leadForm').name.focus()},50)});
+function tplFor(l,kind){
+  const u=U.find(x=>x.id===l.unit_id),n=l.name?(' '+l.name.split(' ')[0]):'',t=u?`${KN[u.kind]} ${u.title}`:'الوحدة';
+  const T={
+    first:`أهلاً${n} يا فندم 🌷\nبخصوص ${t}${u?.region?' في '+u.region:''}:\n${u?quick(u).concat(u.feat||[]).slice(0,4).map(f=>'• '+f).join('\n'):''}\n${u?.down?'• المقدم '+u.down:u?.total?'• السعر '+u.total:''}\n\nحضرتك بتدور على سكن ولا استثمار؟ عشان أوضحلك اللي يناسبك أكتر.`,
+    follow:`مساء الخير${n} 🌷\nحبيت أطمن، لسه مهتم بـ ${t}؟\nلو حابب نحدد معاد معاينة الأسبوع ده، قولي اليوم اللي يناسبك.`,
+    visit:`أهلاً${n} 🌷\nتأكيد معاد المعاينة: [اليوم] الساعة [..]\nالعنوان: ${u?.region||''}${u?.address?'، '+u.address:''}\nلو حصل أي تغيير بلغني. في انتظار حضرتك.`,
+    after:`أهلاً${n} 🌷\nشكرًا إنك جيت عاينت النهارده.\nإيه رأيك في الوحدة؟ ولو في أي حاجة محتاج توضيحها، أو عايز تشوف وحدة تانية قريبة، أنا موجود.`,
+    cold:`مساء الخير${n} 🌷\nنزلت عندنا وحدات جديدة ${l.region?'في '+l.region:''} ممكن تناسب حضرتك${l.budget?' في حدود '+l.budget:''}.\nتحب أبعتلك التفاصيل؟`};
+  return T[kind];
+}
+function drawCRM(){
+  $('leadUnit').innerHTML=unitOpts();
+  const q=$('crmQ').value.trim();
+  const counts=Object.fromEntries(Object.keys(STG).map(k=>[k,LEADS.filter(l=>l.stage===k).length]));
+  const open=LEADS.filter(l=>!['won','lost'].includes(l.stage));
+  $('pipe').innerHTML=[['open','المفتوحين',open.length],...Object.entries(STG).map(([k,v])=>[k,v,counts[k]]),['all','الكل',LEADS.length]].map(([k,v,n])=>`<button data-stage="${k}" class="${crmStage===k?'on':''}"><b>${n}</b>${v}</button>`).join('');
+  const due=open.filter(l=>l.next_date&&l.next_date<=today()).sort((a,b)=>a.next_date.localeCompare(b.next_date));
+  $('crmDue').innerHTML=due.length?due.map(l=>`<div><span><b>${esc(l.name)}</b> · ${STG[l.stage]||''}${l.unit_id?' · '+esc(l.unit_id):''}</span><span class="${l.next_date<today()?'old':''}">${l.next_date<today()?'متأخرة '+daysAgo(l.next_date)+' يوم':'النهارده'} ${waNum(l.phone)?`· <a href="https://wa.me/${waNum(l.phone)}?text=${encodeURIComponent(tplFor(l,'follow'))}" target="_blank" rel="noopener">ابعت متابعة</a>`:''}</span></div>`).join(''):'<span style="color:var(--mut)">مفيش متابعات النهارده. وقت كويس تنزّل إعلان أو تكلم عميل قديم.</span>';
+  let L=LEADS.filter(l=>crmStage==='all'||(crmStage==='open'?!['won','lost'].includes(l.stage):l.stage===crmStage));
+  if(q)L=L.filter(l=>[l.name,l.phone,l.notes,l.region,l.budget,l.unit_id,l.source].join(' ').includes(q));
+  L.sort((a,b)=>(a.next_date||'9999').localeCompare(b.next_date||'9999'));
+  $('leadList').innerHTML=L.length?L.map(l=>{const u=U.find(x=>x.id===l.unit_id),wn=waNum(l.phone),isDue=l.next_date&&l.next_date<=today()&&!['won','lost'].includes(l.stage);
+    const sug=U.filter(x=>x.status==='available'&&x.id!==l.unit_id&&l.region&&(x.region||'').includes(l.region.trim())).slice(0,3);
+    return `<article class="lc ${isDue?'due':''}"><div class="top"><b>${esc(l.name)}</b><select data-lst="${l.id}" aria-label="مرحلة ${esc(l.name)}">${Object.entries(STG).map(([k,v])=>`<option value="${k}"${k===l.stage?' selected':''}>${v}</option>`).join('')}</select></div>
+    <div class="meta">${l.phone?`<a href="tel:${esc(l.phone)}">📞 ${esc(l.phone)}</a>`:''}${l.source?`<span>${esc(l.source)}</span>`:''}${l.need?`<span>${esc(l.need)}</span>`:''}${l.budget?`<span>💵 ${esc(l.budget)}</span>`:''}${l.region?`<span>📍 ${esc(l.region)}</span>`:''}</div>
+    ${u?`<a href="#${esc(u.id)}">🏠 ${esc(u.id)} · ${esc(u.title)}</a>`:''}
+    ${l.notes?`<div class="desc">${esc(l.notes)}</div>`:''}
+    <div class="row"><label style="font-size:14px">المتابعة <input type="date" data-lnext="${l.id}" value="${esc(l.next_date||'')}"></label>
+      <button class="tb" type="button" data-lplus="${l.id}">+3 أيام</button></div>
+    <div class="row">${wn?`<select data-ltpl="${l.id}" aria-label="رسالة جاهزة"><option value="">رسالة جاهزة على واتساب…</option><option value="first">أول رد</option><option value="follow">متابعة</option><option value="visit">تأكيد معاينة</option><option value="after">بعد المعاينة</option><option value="cold">وحدات جديدة</option></select>`:''}
+      <button class="tb" type="button" data-lnote="${l.id}">ملاحظة</button><button class="tb del" type="button" data-ldel="${l.id}">حذف</button></div>
+    ${sug.length?`<div class="meta">ممكن يناسبه: ${sug.map(x=>`<a href="#${esc(x.id)}">${esc(x.id)}</a>`).join('، ')}</div>`:''}
+  </article>`}).join(''):'<p class="msg">مفيش عملاء هنا لسه. سجّل أول عميل من الفورم اللي فوق.</p>';
+}
+async function saveLead(id,patch){const {error}=await sb.from('leads').update({...patch,updated:new Date().toISOString()}).eq('id',id);if(error)throw error;const l=LEADS.find(x=>x.id===id);Object.assign(l,patch);drawCRM();dash()}
+$('leadForm').addEventListener('submit',async e=>{e.preventDefault();const fd=Object.fromEntries(new FormData(e.target));for(const k in fd){fd[k]=String(fd[k]).trim();if(!fd[k])fd[k]=null}
+  const {data,error}=await sb.from('leads').insert({...fd,stage:'new'}).select().single();
+  if(error){console.warn(error);toast('مااتسجلش، جرّب تاني');return}LEADS.unshift(data);e.target.reset();toast('اتسجل '+data.name+' ✓');drawCRM();dash()});
+$('crmQ').addEventListener('input',drawCRM);
+$('pipe').addEventListener('click',e=>{const b=e.target.closest('[data-stage]');if(b){crmStage=b.dataset.stage;drawCRM()}});
+$('vcrm').addEventListener('change',async e=>{const t=e.target,d=t.dataset;
+  try{if(d.lst)await saveLead(d.lst,{stage:t.value});
+  else if(d.lnext)await saveLead(d.lnext,{next_date:t.value||null});
+  else if(d.ltpl&&t.value){const l=LEADS.find(x=>x.id===d.ltpl);window.open(`https://wa.me/${waNum(l.phone)}?text=${encodeURIComponent(tplFor(l,t.value))}`,'_blank','noopener');t.value=''}
+  if(d.lst||d.lnext)toast('اتحفظ ✓')}catch(err){console.warn(err);toast('مااتحفظش')}});
+$('vcrm').addEventListener('click',async e=>{const t=e.target.closest('[data-lplus],[data-lnote],[data-ldel]');if(!t)return;const d=t.dataset;
+  try{if(d.lplus){const x=new Date();x.setDate(x.getDate()+3);await saveLead(d.lplus,{next_date:x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')});toast('المتابعة بعد 3 أيام ✓')}
+  else if(d.lnote){const l=LEADS.find(x=>x.id===d.lnote);const card=t.closest('.lc');if(card.querySelector('.nf'))return;const f=document.createElement('form');f.className='nf row';f.innerHTML='<input name="n" style="flex:1" placeholder="ملاحظة جديدة" aria-label="ملاحظة جديدة"><button class="tb">حفظ</button>';card.append(f);f.n.focus();
+    f.onsubmit=async ev=>{ev.preventDefault();const v=f.n.value.trim();if(!v)return;const stamp=today();try{await saveLead(l.id,{notes:(l.notes?l.notes+'\n':'')+stamp+': '+v});toast('اتحفظت ✓')}catch(err){toast('مااتحفظتش')}}}
+  else if(d.ldel){if(t.dataset.sure!=='1'){t.dataset.sure='1';t.textContent='متأكد؟';setTimeout(()=>{if(t.isConnected){t.dataset.sure='';t.textContent='حذف'}},3000);return}
+    const {error}=await sb.from('leads').delete().eq('id',d.ldel);if(error)throw error;LEADS=LEADS.filter(x=>x.id!==d.ldel);drawCRM();dash();toast('اتحذف')}}catch(err){console.warn(err);toast('مانفعش، جرّب تاني')}});
+
+/* ---- الإعلانات ---- */
+function buildAd(u,style){
+  if(!u)return '';
+  const specs=quick(u),feat=u.feat||[],loc=`${u.region||''}${u.address?'، '+u.address:''}`,pay=[u.down?`مقدم ${u.down}`:'',u.inst||'',u.total&&!u.down?`السعر ${u.total}`:''].filter(Boolean);
+  const pts=[...specs,...feat].map(s=>'• '+s).join('\n');
+  const contact=`للتواصل والمعاينة: ${TEL}`;
+  if(style==='points')return `${u.title}\n${loc}\n\n${pts}\n${pay.map(p=>'• '+p).join('\n')}\n\n${contact}`;
+  if(style==='compare')return u.kind==='share'?`بدل ما تدفع ${u.down||'المقدم'} في شقة واحدة…\nادفعهم في سهم كامل وتبقى شريك في البرج\n\n${pts}\n\n${pay.join('\n')}\n📍 ${loc}\n${contact}`:`بدل ما تستنى سنين على شقة تحت الإنشاء…\n${u.delivery==='فوري'?'استلم شقتك النهارده!':'شوف الشقة دي'}\n\n${pts}\n\n${pay.join('\n')}\n📍 ${loc}\n${contact}`;
+  if(style==='question')return `${u.kind==='share'?`لو معاك ${u.down||'المقدم'}، تشتري شقة… ولا تشتري سهم فيه شقتين ونص ومحل؟`:`بتدور على ${u.size||'شقة'} ${u.facing||''} في ${u.region||'الفيوم'}؟`}\n\n${pts}\n\n${pay.join('\n')}\n${contact}`;
+  if(style==='emoji')return `🏠 ${u.title}\n📍 ${loc}\n\n${[...specs,...feat].map(s=>'✅ '+s).join('\n')}\n\n${pay.map(p=>'💵 '+p).join('\n')}\n📞 ${TEL}\n💬 ${T}`;
+  return `${u.title}\n${specs.slice(0,3).join(' | ')}\n${pay[0]||''}\n📞 ${TEL}`;
+}
+function drawAds(){
+  const cur=$('adUnit').value;$('adUnit').innerHTML=unitOptsAd(cur||U.find(u=>u.status==='available')?.id||'');if(cur==='__new')$('adUnit').value='__new';
+  adRefresh();
+  if(!$('adLog').posted.value)$('adLog').posted.value=today();
+  const last={};for(const a of ADS){if(!last[a.unit_id]||a.posted>last[a.unit_id])last[a.unit_id]=a.posted}
+  const av=U.filter(u=>u.status==='available').map(u=>({u,d:last[u.id]})).sort((a,b)=>(a.d||'0').localeCompare(b.d||'0'));
+  $('adAge').innerHTML=av.map(({u,d})=>`<div><span><a href="#${esc(u.id)}">${esc(u.id)}</a> · ${esc(u.title)}</span><span class="${!d||daysAgo(d)>3?'old':''}">${d?(daysAgo(d)===0?'النهارده':'من '+daysAgo(d)+' يوم'):'ماتنزلش لسه'} · <button class="tb" type="button" data-adpick="${esc(u.id)}">اعمل إعلان</button></span></div>`).join('')||'<span style="color:var(--mut)">مفيش وحدات متاحة.</span>';
+  $('adList').innerHTML=ADS.slice(0,30).map(a=>`<div><span>${esc(a.posted)} · ${a.unit_id?`<a href="#${esc(a.unit_id)}">${esc(a.unit_id)}</a>`:esc(a.notes||'إعلان جديد')} · ${esc(a.place||'')}</span><span>${httpsOnly(a.url)?`<a href="${esc(a.url)}" target="_blank" rel="noopener">البوست ↗</a> · `:''}<button class="tb del" type="button" data-addel="${a.id}">شيل</button></span></div>`).join('')||'<span style="color:var(--mut)">لسه ماسجلتش إعلانات. بعد ما تنزّل إعلان، سجّله من الفورم اللي فوق.</span>';
+}
+function adItem(){if($('adUnit').value!=='__new')return U.find(u=>u.id===$('adUnit').value);const f=Object.fromEntries(new FormData($('adNew')));const o={id:'NEW',kind:f.kind,feat:String(f.feat||'').split('\n').map(x=>x.trim()).filter(Boolean)};for(const k of ['title','region','address','size','rooms','baths','floor','facing','finish','delivery','total','down','inst'])o[k]=String(f[k]||'').trim();if(!o.title)o.title=[KN[o.kind]||(o.kind==='land'?'أرض':'وحدة'),o.size].filter(Boolean).join(' ')||'وحدة جديدة';return o}
+function adRefresh(){$('adNew').hidden=$('adUnit').value!=='__new';$('adOut').textContent=buildAd(adItem(),$('adStyle').value)||'اختار وحدة.'}
+['adUnit','adStyle'].forEach(i=>$(i).addEventListener('change',adRefresh));$('adNew').addEventListener('input',adRefresh);
+$('adToUnit').onclick=()=>{const o=adItem();openForm({...o,id:null,status:'available',kind:o.kind==='land'?'flat':o.kind},null,true)};
+$('adCopy').onclick=()=>copy($('adOut').textContent);
+$('adLog').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,uid=$('adUnit').value;if(!uid){toast('اختار الوحدة الأول');return}
+  const url=f.url.value.trim();const {data,error}=await sb.from('ads').insert({unit_id:uid==='__new'?null:uid,notes:uid==='__new'?adItem().title:null,place:f.place.value.trim(),url:/^https:\/\//.test(url)?url:null,posted:f.posted.value||today()}).select().single();
+  if(error){console.warn(error);toast('مااتسجلش');return}ADS.unshift(data);f.place.value='';f.url.value='';toast('اتسجل ✓');drawAds()});
+$('vads').addEventListener('click',async e=>{const p=e.target.closest('[data-adpick]'),d=e.target.closest('[data-addel]');
+  if(p){$('adUnit').value=p.dataset.adpick;$('adOut').textContent=buildAd(U.find(u=>u.id===p.dataset.adpick),$('adStyle').value);$('adUnit').scrollIntoView({behavior:'smooth',block:'center'})}
+  if(d){const {error}=await sb.from('ads').delete().eq('id',d.dataset.addel);if(error){toast('مانفعش');return}ADS=ADS.filter(a=>a.id!==d.dataset.addel);drawAds()}});
+
+/* ---- اتعلم ---- */
+const LEARN=[
+{id:'lt-golden',h:'القاعدة الذهبية',html:`<p class="note"><b>عمرك ما تخمّن.</b> لو العميل سأل عن حاجة مش متأكد منها (رقم، أو ورق، أو ميعاد استلام)، قول: <b>"سؤال مهم، هتأكد لحضرتك من المطور وأرد عليك النهارده."</b> وبعدين اسأل شريف، وارجع للعميل في نفس اليوم. الرد الصح المتأخر ساعة أحسن من رد غلط يضيّع ثقة العميل.</p>`},
+{id:'lt-terms',h:'المصطلحات اللي هتسمعها',items:[
+['التحميل','نسبة بتتضاف على المساحة الصافية (اللي جوه باب الشقة)، مقابل نصيبك في الأماكن المشتركة: السلم، والأسانسير، والمدخل، والحيطان، والمناور. مثال: شقة 100م صافي بتحميل 20% تبقى 120م إجمالي. كتير من الأسعار بتتحسب على الإجمالي، فلازم تعرف الرقم ده. النسبة بتختلف من برج للتاني، فاسأل عليها في كل وحدة.'],
+['المساحة الصافية والإجمالية','الصافي = جوه الشقة بس. الإجمالي (أو "المباني") = الصافي + التحميل. لما العميل يقارن بين شقتين، اتأكد إنكم بتقارنوا صافي بصافي.'],
+['نص تشطيب','الشقة فيها محارة على الحيطان، ومواسير الكهربا والسباكة، وغالبًا الشبابيك. ناقص عادةً: البلاط، والدهانات، والأبواب الداخلية، والأدوات الصحية، والمطبخ. المعنى بيختلف من مطور للتاني، فاسأل: "نص التشطيب هنا فيه إيه بالظبط؟"'],
+['طوب أحمر / على العضم','الهيكل والحيطان بس، من غير محارة ولا كهربا ولا سباكة. أرخص، بس محتاجة تشطيب كامل.'],
+['تشطيب كامل / سوبر لوكس / ألترا لوكس','الشقة جاهزة للسكن. "سوبر لوكس" و"ألترا" مش ليهم تعريف رسمي، فاسأل عن الخامات: نوع البلاط، والأدوات الصحية، والمطبخ.'],
+['اتحاد ملاك','مجموعة ناس بيتشاركوا في أرض وبيبنوا عليها برج، وكل واحد بيدفع نصيبه من الأرض والبنا. بيبقى أرخص من الشراء من مطور، بس فيه مخاطرة: البنا ممكن يتأخر، وتكلفته ممكن تزيد، وأي عضو ممكن يتأخر في دفعاته.'],
+['السهم','نصيب الشخص في الاتحاد. السهم بيحدد الوحدات اللي هتبقى ليه (مثلاً شقتين ونص + محل + بدروم) + حصته في الأرض والروف.'],
+['"+ التكاليف" في الإعلان','يعني السعر اللي مكتوب هو تمن السهم (الأرض)، وفوقه نصيبك في تكلفة البنا، وبتدفعها على دفعات مع تقدّم البنا. اسأل دايمًا: الإجمالي التقريبي كام؟'],
+['حصة في الأرض والروف','ليك نسبة من ملكية الأرض نفسها، ومن السطح (الروف). مهمة لو البرج اتهد أو اتباع في يوم من الأيام.'],
+['الرخصة / مرخص','تصريح بناء من الحي أو المحافظة بعدد أدوار معين. "مرخص 8 أدوار" يعني مسموح بـ 8 بس. الأدوار اللي فوق الرخصة بتبقى مخالفة، وخطر على المشتري (ممكن تتعرض لغرامة أو إزالة، ومش هتعرف تسجّلها).'],
+['العقد الابتدائي','عقد البيع بين البايع والمشتري، قبل التسجيل. ده أشهر عقد في السوق، بس مش أقوى حماية.'],
+['صحة توقيع / صحة ونفاذ','قضايا بتترفع في المحكمة عشان تقوّي العقد الابتدائي. "صحة التوقيع" بتثبت إن البايع مضى، و"صحة ونفاذ" أقوى، لأنها بتثبت البيع نفسه.'],
+['الشهر العقاري / عقد مسجل','أقوى حماية للملكية في مصر. الشقة المسجلة أسهل في البيع، وتقدر تاخد عليها قرض.'],
+['توكيل','البيع بيتم بتوكيل رسمي من المالك لحد تاني (أو للمشتري). مهم تتأكد إن التوكيل ساري ويسمح بالبيع.'],
+['العدادات','كهربا، ومية، وغاز. اسأل: متركبة؟ ولا الشقة هتاخد عداد كودي؟ ولا لسه هتدفع فلوس تركيبها؟'],
+['الواجهة: بحري / قبلي / شرقي / غربي','بحري = ناحية الشمال، ودي أكتر واجهة بيحبها الناس في مصر، لأن الهوا جاي منها. غربي بتاخد شمس العصر (أحرّ في الصيف). الشقة اللي على أكتر من واجهة، أو على ناصية، بيبقى نورها وتهويتها أحسن.'],
+['ناصية','البرج على تقاطع شارعين. واجهتين، ونور أكتر، والمحلات اللي على الناصية بتبقى أغلى.'],
+['منور','فتحة جوه العمارة للتهوية. الأوضة اللي شباكها على منور بس، نورها وهواها أقل من الأوضة اللي على الشارع.'],
+['المقدم / الأقساط / الدفعات','المقدم = اللي بتدفعه أول ما تتعاقد. الأقساط = مبالغ ثابتة كل شهر أو كل 3 شهور. الدفعات مع المباني = بتدفع كل ما البنا يوصل لمرحلة.'],
+['جدية حجز / عربون','مبلغ صغير بيحجز الوحدة لحد العقد. اسأل المطور: بيترد لو العميل رجع في كلامه؟'],
+['عمولة السمسار','نسبة من تمن البيع، وبتتفق عليها <b>كتابةً</b> مع المالك أو المطور قبل ما تبدأ تسوّق.']]},
+{id:'lt-build',h:'البنا بيحصل إزاي (عشان تفهم "وصلنا فين")',steps:[
+['الأرض والرخصة','شراء الأرض، وعمل الرسومات، وطلع رخصة البنا.'],
+['الحفر','بيحفروا مكان الأساسات (والبدروم لو فيه).'],
+['الأساسات','الخرسانة اللي البرج كله بيقف عليها. مرحلة مهمة، بس العميل مش بيشوفها.'],
+['الهيكل الخرساني','الأعمدة والأسقف، دور ورا دور. الصور اللي فيها سقالات خشب هي المرحلة دي. هنا بيتقال "وصلنا الدور الكام".'],
+['المباني (الطوب)','بيقفلوا الحيطان بين الأعمدة، والشقق بتبان.'],
+['الكهربا والسباكة','بيمدّوا المواسير والخراطيم جوه الحيطان والأرضيات.'],
+['المحارة','طبقة الأسمنت اللي بتغطي الطوب. بعدها الشقة تبقى "نص تشطيب" تقريبًا.'],
+['الواجهة والأسانسير','تشطيب الواجهة الخارجية، وتركيب الأسانسير والسلم.'],
+['التشطيب والعدادات','لو الوحدة متباعة متشطبة، بيحصل هنا: البلاط والدهانات والأبواب والأدوات الصحية. وبعدين تركيب العدادات والتسليم.']],note:'المدة بتفرق حسب حجم البرج، والفلوس، والعمالة. لما مطور يقول "استلام خلال 3 شهور"، اسأله: استلام إيه بالظبط؟ (العضم؟ المحارة؟ التشطيب؟)، ودلوقتي في أنهي مرحلة من دول؟'},
+{id:'lt-cost',h:'تكلفة البنا (إزاي تشرحها)',html:`<p>تكلفة البنا هي مجموع: الحديد، والأسمنت، والطوب، والرمل، والعمالة، وأجر المقاول والمهندس، والأسانسير، والواجهة. وبتتحسب غالبًا <b>للمتر المربع</b>.</p><ul><li>أسعار الحديد والأسمنت بتتغير كتير، فتكلفة البنا ممكن تزيد عن المتوقع. ده أكبر خطر في اتحاد الملاك.</li><li>في الاتحاد، كل عضو بيدفع نصيبه حسب مساحة وحداته، على دفعات مع تقدّم البنا.</li><li>لما العميل يسأل "التكاليف كام؟": اسأل المطور عن <b>المتوقع للمتر</b> و<b>الإجمالي التقريبي للسهم</b>، وقول للعميل إنه تقدير ممكن يتغير مع أسعار الخامات.</li></ul><p class="note">ماتديش العميل رقم تكلفة من عندك. الأرقام بتتغير كل شهر، والرقم الغلط هنا ممكن يبوّظ البيعة كلها.</p>`},
+{id:'lt-faq',h:'أسئلة العملاء وإزاي ترد',items:[
+['"التحميل كام؟"','لو عارف: "الصافي [..]م، والتحميل [..]%، يعني الإجمالي حوالي [..]م." لو مش عارف: "سؤال مهم، هتأكد من المطور وأرد عليك النهارده."'],
+['"الورق إيه؟ العقد إزاي؟"','اعرف قبلها: نوع العقد (ابتدائي؟ صحة ونفاذ؟ مسجل؟)، ومين بيمضي (المالك؟ الاتحاد؟ بتوكيل؟). ورد: "العقد [..]، وتقدر تراجعه مع محامي قبل ما تمضي، ودي حاجة إحنا نفسنا بننصح بيها."'],
+['"البرج مرخص كام دور؟ والوحدة في دور مرخص؟"','لازم تكون عارفه. لو الوحدة فوق الرخصة، لازم العميل يعرف، ماتخبيش.'],
+['"نص التشطيب فيه إيه؟"','اسأل المطور عن القايمة بالظبط، وابعتها للعميل كنقط.'],
+['"الاستلام إمتى؟ ولو اتأخر؟"','قول الميعاد اللي المطور قاله + "استلام إيه بالظبط". ولو في شرط جزائي على التأخير في العقد، اذكره.'],
+['"في خصم كاش؟" / "السعر نهائي؟"','ماتوعدش بخصم. قول: "هعرضه على المالك وأرد عليك." وقبل ما تقول كده، اعرف من المالك الحد الأدنى.'],
+['"أعاين إمتى؟"','دايمًا اقترح ميعادين محددين: "ينفع بكرة الساعة 5، ولا السبت الصبح؟" أحسن من "إمتى يناسبك؟".'],
+['"العدادات والمرافق؟"','اعرف: متركبة؟ كودي؟ هيدفع تركيبها؟ والغاز داخل المنطقة؟'],
+['"إيه الفرق بين السهم والشقة؟"','"الشقة وحدة واحدة جاهزة أو تحت الإنشاء. السهم نصيب في برج اتحاد ملاك: بتاخد أكتر من وحدة + حصة في الأرض بسعر أقل، بس بتدفع على مراحل مع البنا، وفيه مخاطرة إن التكلفة تزيد أو البنا يتأخر."'],
+['"في مصاريف تانية؟"','زي: صيانة، أو عدادات، أو تسجيل، أو عمولة. اعرفها من المطور، وقولها للعميل من الأول. المصاريف اللي بتظهر في الآخر بتبوّظ الثقة.']]},
+{id:'lt-obj',h:'الاعتراضات وإزاي ترد',items:[
+['"غالي"','ماتدافعش عن السعر على طول. اسأل: "غالي مقارنة بإيه؟" لو قارن بوحدة أصغر أو أبعد، وضّح الفرق. لو ميزانيته أقل، رشّحله وحدة تانية تناسبه.'],
+['"هفكر"','"أكيد، ده قرار كبير. إيه أكتر حاجة محتاج تفكر فيها: السعر، ولا المكان، ولا الدفع؟" وبعدين حدّد معاه ميعاد متابعة، وسجّله في العملاء.'],
+['"هسأل جوزي / أهلي"','"طبعًا. تحب أبعتلك التفاصيل والصور في رسالة واحدة تبعتها لهم؟ ولو حابين تيجوا تعاينوا مع بعض، أحدد معاد."'],
+['"مش واثق في الاتحاد"','"معاك حق تسأل. تعالى عاين البرج بنفسك وشوف الشغل، وأبعتلك صورة الرخصة والعقد تراجعهم مع محامي." ماتقولش "مفيش أي مخاطرة".'],
+['"عايز أشوف حاجات تانية"','"تمام، قولي أهم 3 حاجات بتدور عليها، وأنا أرشحلك من اللي عندنا." وسجّل طلبه في العملاء.'],
+['ماردّش على الرسايل','ابعت متابعة بعد يومين، وبعدين بعد أسبوع برسالة "وحدات جديدة". ماتبعتش كل يوم.']]},
+{id:'lt-check',h:'اسأل المطور (شريف) عن كل وحدة',checklist:['السعر النهائي، وأقل سعر ممكن','المساحة الصافية والإجمالية، ونسبة التحميل','نوع العقد، ومين بيمضي','الرخصة: كام دور؟ والوحدة في دور مرخص؟','مرحلة البنا دلوقتي، والاستلام إمتى، واستلام إيه','نص التشطيب فيه إيه بالظبط','العدادات والمرافق','نظام الدفع: كام دفعة؟ كل قد إيه؟','أي مصاريف إضافية','عمولتك، متفق عليها كتابةً','صور حديثة، وإذن تستخدمها في الإعلانات']},
+{id:'lt-call',h:'سكريبت أول مكالمة',steps:[
+['عرّف نفسك','"أهلاً يا فندم، معاك ميار من عقارات الفيوم، بخصوص الإعلان اللي حضرتك سألت عليه."'],
+['اسأل قبل ما تتكلم','"حضرتك بتدور على سكن ولا استثمار؟ وفي أنهي منطقة؟ والميزانية أو المقدم في حدود كام؟"'],
+['اربط الوحدة باحتياجه','اختار 2-3 مميزات بس ليها علاقة باللي قاله، مش كل المواصفات.'],
+['قول عيب واحد بصراحة','"الوحدة دي تحت الإنشاء، فالاستلام بعد [..]." الصراحة بتبني ثقة.'],
+['اقفل على خطوة','"ينفع نعاين بكرة الساعة 5، ولا السبت الصبح؟"'],
+['سجّل','بعد المكالمة على طول: سجّله في العملاء، وحط ميعاد متابعة.']]}];
+function drawLearn(){
+  if($('ltBody').dataset.done)return;
+  $('ltBody').innerHTML=LEARN.map(s=>`<section id="${s.id}" class="box" data-lts><h2>${s.h}</h2>
+    ${s.html||''}
+    ${s.items?s.items.map(([q,a])=>`<details data-lti><summary>${q}</summary><p>${a}</p></details>`).join(''):''}
+    ${s.steps?`<ol class="steps">${s.steps.map(([t,d])=>`<li data-lti><div><b>${t}</b><div>${d}</div></div></li>`).join('')}</ol>`:''}
+    ${s.note?`<p class="note" style="margin:0">${s.note}</p>`:''}
+    ${s.checklist?`<ul class="steps">${s.checklist.map(c=>`<li data-lti style="grid-template-columns:1fr">☐ ${c}</li>`).join('')}</ul>`:''}
+  </section>`).join('');
+  $('ltBody').dataset.done='1';
+}
+$('ltQ').addEventListener('input',()=>{const q=$('ltQ').value.trim();document.querySelectorAll('[data-lti]').forEach(el=>{const hit=!q||el.textContent.includes(q);el.hidden=!hit;if(hit&&q&&el.tagName==='DETAILS')el.open=true});document.querySelectorAll('[data-lts]').forEach(s=>{s.hidden=!!q&&!s.textContent.includes(q)})});
+document.querySelector('.ltnav').addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'})});
+
+
+/* ---- أفكار ---- */
+let IDEAS=[],ideaTag='';
+const AD_LIB=[['طلعت مصطفى','talaat moustafa'],['بالم هيلز','palm hills'],['إعمار مصر','emaar misr'],['هايد بارك','hyde park'],['مدينة مصر','madinet masr'],['ماونتن فيو','mountain view'],['تطوير مصر','tatweer misr'],['سوديك','sodic'],['عقارات الفيوم','عقارات الفيوم']];
+const libUrl=q=>'https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&search_type=keyword_unordered&q='+encodeURIComponent(q);
+async function loadIdeas(){const {data,error}=await sb.from('inspo').select('*').order('created',{ascending:false});if(error){console.warn(error);return}IDEAS=data}
+function drawIdeas(){
+  $('adLib').innerHTML=AD_LIB.map(([n,q])=>`<a class="tb" href="${libUrl(q)}" target="_blank" rel="noopener">${n} ↗</a>`).join('');
+  const tags=[...new Set(IDEAS.map(i=>i.tag).filter(Boolean))];
+  $('ideaTags').innerHTML=['',...tags].map(t=>`<button data-itag="${esc(t)}" class="${ideaTag===t?'on':''}"><b>${t?IDEAS.filter(i=>i.tag===t).length:IDEAS.length}</b>${t?esc(t):'الكل'}</button>`).join('');
+  const q=$('ideaQ').value.trim();
+  const L=IDEAS.filter(i=>(!ideaTag||i.tag===ideaTag)&&(!q||[i.title,i.note,i.url,i.tag].join(' ').includes(q)));
+  $('ideaList').innerHTML=L.length?L.map(i=>`<article class="lc">
+    <div class="top"><b>${esc(i.title||'فكرة')}</b><span class="kind">${esc(i.tag||'')}</span></div>
+    ${(i.images||[]).filter(okUrl).length?`<div class="ic"><div class="ics">${i.images.filter(okUrl).map(p=>`<a href="${esc(p)}" target="_blank" rel="noopener"><img src="${esc(p)}" alt="صورة محفوظة" loading="lazy"></a>`).join('')}</div></div>`:''}
+    ${i.note?`<div class="desc">${esc(i.note)}</div>`:''}
+    ${httpsOnly(i.url)?`<a class="ilink" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.url)} ↗</a>`:''}
+    <div class="meta"><span>${esc(String(i.created||'').slice(0,10))}</span></div>
+    <div class="row">${i.note?`<button class="tb" type="button" data-icopy="${i.id}">انسخ النص</button>`:''}<button class="tb del" type="button" data-idel="${i.id}">حذف</button></div>
+  </article>`).join(''):'<p class="msg">لسه مافيش أفكار محفوظة. لما تشوف إعلان أو معلومة عجبتك، احفظها من فوق.</p>';
+}
+$('ideaForm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=$('ideaSave');b.disabled=true;
+  try{const imgs=[];for(const [k,file] of [...f.files.files].entries()){toast(`بنرفع صورة ${k+1}...`);imgs.push(await upload(file))}
+    const url=f.url.value.trim(),row={title:f.title.value.trim()||null,url:/^https:\/\//.test(url)?url:null,tag:f.tag.value,note:f.note.value.trim()||null,images:imgs};
+    if(!row.title&&!row.url&&!row.note&&!imgs.length){toast('اكتب حاجة أو ضيف صورة الأول');b.disabled=false;return}
+    const {data,error}=await sb.from('inspo').insert(row).select().single();if(error)throw error;IDEAS.unshift(data);f.reset();toast('اتحفظت ✓');drawIdeas()}
+  catch(err){console.warn(err);toast('مااتحفظتش، جرّب تاني')}b.disabled=false});
+$('ideaQ').addEventListener('input',drawIdeas);
+$('videas').addEventListener('click',async e=>{const t=e.target.closest('[data-itag],[data-icopy],[data-idel]');if(!t)return;const d=t.dataset;
+  if(d.itag!==undefined){ideaTag=d.itag;drawIdeas()}
+  else if(d.icopy)copy(IDEAS.find(i=>i.id===d.icopy)?.note||'');
+  else if(d.idel){if(d.sure!=='1'){t.dataset.sure='1';t.textContent='متأكد؟';setTimeout(()=>{if(t.isConnected){t.dataset.sure='';t.textContent='حذف'}},3000);return}
+    const {error}=await sb.from('inspo').delete().eq('id',d.idel);if(error){toast('مانفعش');return}IDEAS=IDEAS.filter(i=>i.id!==d.idel);drawIdeas()}});
+
+/* ---------- data ---------- */
+let w='';for(let r=0;r<10;r++)for(let i=0;i<6;i++)w+=`<rect x="${156+i*38}" y="${92+r*19}" width="22" height="11" rx="2" ${(r+i)%5?'':'fill="#ff6b4a"'}/>`;$('win').innerHTML=w;
+regions();
+const timer=setTimeout(()=>{if(!U.length)fail('التحميل واخد وقت. اتأكد من النت، وجرّب تاني.')},10000);
+function fail(m){clearTimeout(timer);$('grid').innerHTML=`<p class="msg">${esc(m)}<br><button class="btn" style="margin-top:12px" data-retry>جرّب تاني</button></p>`}
+const refresh=()=>{regions();draw();stats();dash();route()};
+const toRow=u=>({id:u.id,kind:u.kind,status:u.status,title:u.title,region:u.region||null,address:u.address||null,size:u.size||null,rooms:u.rooms||null,baths:u.baths||null,floor:u.floor||null,facing:u.facing||null,finish:u.finish||null,license:u.license||null,delivery:u.delivery||null,feat:u.feat||[],total:u.total||null,down:u.down||null,inst:u.inst||null,pay_note:u.payNote||null,descr:u.desc||null,photos:u.photos||[],created:new Date(u.created||Date.now()).toISOString(),updated:new Date().toISOString()});
+const fromRow=r=>({...r,payNote:r.pay_note,desc:r.descr,feat:r.feat||[],photos:r.photos||[],created:Date.parse(r.created)||0,updated:Date.parse(r.updated)||0});
+async function saveUnit(u){const {error}=await sb.from('units').upsert(toRow(u));if(error)throw error;const n=fromRow(toRow(u));const i=U.findIndex(x=>x.id===u.id);if(i<0)U.push(n);else U[i]=n;refresh()}
+async function upload(f){const ext=(f.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'');const path=`${Date.now()}-${Math.random().toString(36).slice(2,8)}.${ext}`;const {error}=await sb.storage.from('photos').upload(path,f,{contentType:f.type,upsert:false});if(error)throw error;return sb.storage.from('photos').getPublicUrl(path).data.publicUrl}
+async function loadUnits(){const {data,error}=await sb.from('units').select('*');if(error)throw error;clearTimeout(timer);U=data.map(fromRow);refresh()}
+async function loadPriv(){const {data,error}=await sb.from('unit_private').select('*');if(error){console.warn(error);return}P=Object.fromEntries(data.map(r=>[r.id,{postUrl:r.post_url||'',source:r.source||'',comm:r.comm||'',notes:r.notes||'',leads:r.leads||[]}]))}
+async function checkAdmin(){
+  const {data:{session}}=await sb.auth.getSession();
+  $('loginLink').textContent=session?'خروج المطور':'دخول المطور';
+  if(!session){$('admBtn').hidden=true;if(admin)$('admBtn').click();return}
+  const {data,error}=await sb.rpc('is_admin');
+  if(error||!data){$('admBtn').hidden=true;toast('الإيميل ده مش متسجل كمطور');return}
+  $('admBtn').hidden=false;await loadPriv();await loadWS();await loadIdeas();if(!admin)$('admBtn').click();else refresh();
+}
+async function init(){
+  try{
+    const C=window.SITE_CONFIG||{};
+    if(!window.supabase||!C.url||C.url.includes('YOUR_')){fail('الموقع لسه مش متوصل بقاعدة البيانات.');return}
+    sb=sb||window.supabase.createClient(C.url,C.anonKey);
+    await loadUnits();
+    sb.channel('units').on('postgres_changes',{event:'*',schema:'public',table:'units'},()=>loadUnits().catch(console.warn)).subscribe();
+    sb.auth.onAuthStateChange(()=>checkAdmin().catch(console.warn));
+    await checkAdmin();
+  }catch(err){console.warn(err);fail('مش قادرين نوصل للوحدات دلوقتي. حدّث الصفحة وجرّب تاني.')}
+}
+/* login */
+$('loginLink').onclick=async e=>{e.preventDefault();if(!sb)return;const {data:{session}}=await sb.auth.getSession();if(session){await sb.auth.signOut();toast('خرجت ✓');return}$('login').showModal()};
+$('loginForm').addEventListener('submit',async e=>{e.preventDefault();const email=$('loginEmail').value.trim();$('loginBtn').disabled=true;
+  const {error}=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname,shouldCreateUser:true}});
+  $('loginBtn').disabled=false;if(error){toast('مانفعش: '+error.message);return}$('loginMsg').textContent='بعتنالك لينك على الإيميل. افتحه من نفس الجهاز وهتدخل على طول.'});
+$('loginClose').onclick=()=>$('login').close();
+init();
+}
+</script>
+
+</body>
+</html>
